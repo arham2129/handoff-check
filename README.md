@@ -19,5 +19,6 @@ Use source and draft objects with the four string fields shown. An empty string 
 
 ## Motivation
 
-Inspired by the [Proto role description](https://careers-page.com/proto/job/Y6788W5V). Independent demonstration by Irham Shafi. This is a hypothetical failure mode, with no access to production data or evidence of a defect in Proto.
+Inspired by the [Proto QA role description](https://proto.careers-page.com/jobs/bdb8b5ec-ccbc-4bbe-ae54-d55c529f5c8b). Independent demonstration by Irham Shafi. This is a hypothetical failure mode, with no access to production data or evidence of a defect in Proto.
+
 
